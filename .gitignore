@@ -5,3 +5,6 @@ catboost_info/
 .venv/
 data/processed/*.csv 
 .ipynb_checkpoints/
+
+data/processed/bi/
+*.pbix
